@@ -59970,5 +59970,27 @@
     "long_res": 0.02,
     "long_piv": 0.02,
     "long_sup": 0.02
+  },
+  {
+    "status": "success",
+    "ticker": "SPECTSTM",
+    "company": "Spectrum Talent Management Limited",
+    "price": 0,
+    "sector": "Unknown",
+    "volume": "0.0M",
+    "mcap": "254Cr",
+    "pe": 22.0,
+    "sec_pe": 24.3,
+    "f_score": 1,
+    "mos": -100,
+    "verdict": "RISK TRAP",
+    "advice": "DANGER: Failing financials.",
+    "graham": 0,
+    "short_res": 61.0,
+    "short_piv": 57.0,
+    "short_sup": 54.0,
+    "long_res": 64.05,
+    "long_piv": 58.14,
+    "long_sup": 52.92
   }
 ]
