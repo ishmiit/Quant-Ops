@@ -60036,5 +60036,27 @@
     "long_res": 1161.58,
     "long_piv": 947.21,
     "long_sup": 771.52
+  },
+  {
+    "status": "success",
+    "ticker": "BONLON-RE",
+    "company": "BONLON-RE",
+    "price": 0,
+    "sector": "Unknown",
+    "volume": "0.1M",
+    "mcap": "0Cr",
+    "pe": 0,
+    "sec_pe": 0.0,
+    "f_score": 1,
+    "mos": -100,
+    "verdict": "RISK TRAP",
+    "advice": "DANGER: Failing financials.",
+    "graham": 0,
+    "short_res": 1.36,
+    "short_piv": 1.16,
+    "short_sup": 0.74,
+    "long_res": 1.43,
+    "long_piv": 1.18,
+    "long_sup": 0.73
   }
 ]
