@@ -60058,5 +60058,27 @@
     "long_res": 1.43,
     "long_piv": 1.18,
     "long_sup": 0.73
+  },
+  {
+    "status": "success",
+    "ticker": "FOODLINK",
+    "company": "FOODLINK",
+    "price": 191.68,
+    "sector": "Industrials",
+    "volume": "10.5M",
+    "mcap": "0Cr",
+    "pe": 0,
+    "sec_pe": 0.0,
+    "f_score": 7,
+    "mos": -100,
+    "verdict": "QUALITY_GROWTH",
+    "advice": "EXPENSIVE LEADER: Elite health.",
+    "graham": 0,
+    "short_res": 200.34,
+    "short_piv": 193.34,
+    "short_sup": 184.69,
+    "long_res": 210.35,
+    "long_piv": 197.21,
+    "long_sup": 180.99
   }
 ]
