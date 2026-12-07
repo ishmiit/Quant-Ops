@@ -60080,5 +60080,27 @@
     "long_res": 210.35,
     "long_piv": 197.21,
     "long_sup": 180.99
+  },
+  {
+    "status": "success",
+    "ticker": "RAJCC",
+    "company": "RAJCC",
+    "price": 38.57,
+    "sector": "",
+    "volume": "0.0M",
+    "mcap": "0Cr",
+    "pe": 0,
+    "sec_pe": 0.0,
+    "f_score": 5,
+    "mos": -100,
+    "verdict": "NEUTRAL HOLD",
+    "advice": "AVERAGE: No clear edge.",
+    "graham": 0,
+    "short_res": 40.37,
+    "short_piv": 38.99,
+    "short_sup": 37.18,
+    "long_res": 42.39,
+    "long_piv": 39.77,
+    "long_sup": 36.44
   }
 ]
