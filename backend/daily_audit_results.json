@@ -60190,5 +60190,27 @@
     "long_res": 119.46,
     "long_piv": 111.69,
     "long_sup": 100.93
+  },
+  {
+    "status": "success",
+    "ticker": "ENCUBE",
+    "company": "ENCUBE",
+    "price": 996.75,
+    "sector": "Healthcare",
+    "volume": "54.9M",
+    "mcap": "0Cr",
+    "pe": 0,
+    "sec_pe": 0.0,
+    "f_score": 6,
+    "mos": -100,
+    "verdict": "NEUTRAL HOLD",
+    "advice": "AVERAGE: No clear edge.",
+    "graham": 0,
+    "short_res": 1046.37,
+    "short_piv": 977.18,
+    "short_sup": 927.57,
+    "long_res": 1098.69,
+    "long_piv": 996.73,
+    "long_sup": 909.02
   }
 ]
