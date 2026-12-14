@@ -60322,5 +60322,27 @@
     "long_res": 189.98,
     "long_piv": 164.8,
     "long_sup": 145.28
+  },
+  {
+    "status": "success",
+    "ticker": "GUJVICTORY",
+    "company": "GUJVICTORY",
+    "price": 152.71,
+    "sector": "Basic Materials",
+    "volume": "20.2M",
+    "mcap": "0Cr",
+    "pe": 0,
+    "sec_pe": 0.0,
+    "f_score": 5,
+    "mos": -100,
+    "verdict": "NEUTRAL HOLD",
+    "advice": "AVERAGE: No clear edge.",
+    "graham": 0,
+    "short_res": 159.12,
+    "short_piv": 154.58,
+    "short_sup": 148.18,
+    "long_res": 167.07,
+    "long_piv": 157.68,
+    "long_sup": 145.21
   }
 ]
