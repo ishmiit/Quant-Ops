@@ -60850,5 +60850,27 @@
     "long_res": 356.62,
     "long_piv": 342.53,
     "long_sup": 322.11
+  },
+  {
+    "status": "success",
+    "ticker": "TITANSEC",
+    "company": "Titan Securities Ltd",
+    "price": 0,
+    "sector": "Unknown",
+    "volume": "0.0M",
+    "mcap": "0Cr",
+    "pe": 0,
+    "sec_pe": 0.0,
+    "f_score": 1,
+    "mos": -100,
+    "verdict": "RISK TRAP",
+    "advice": "DANGER: Failing financials.",
+    "graham": 0,
+    "short_res": 38.61,
+    "short_piv": 36.8,
+    "short_sup": 35.63,
+    "long_res": 40.54,
+    "long_piv": 37.54,
+    "long_sup": 34.91
   }
 ]
